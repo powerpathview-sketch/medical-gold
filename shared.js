@@ -1,5 +1,5 @@
 // Site version — bump on every deploy
-const MG_VERSION = '2.0';
+const MG_VERSION = '2.1';
 document.addEventListener('DOMContentLoaded', () => {
   const f = document.querySelector('footer .container');
   if (f) {
