@@ -1,5 +1,5 @@
 // Contact form → email via Resend. Requires RESEND_API_KEY env var on the Vercel project.
-const RECIPIENTS = ['jovanovicmilebg@gmail.com', 'hbo2t.studio@gmail.com'];
+const RECIPIENTS = ['jovanovicmilebg@gmail.com'];
 const BCC = 'urosh.belgrade@gmail.com';
 const FROM = 'Medical Gold sajt <info@medicalgold.rs>';
 
