@@ -2,6 +2,7 @@
   "cleanUrls": true,
   "trailingSlash": true,
   "redirects": [
+    { "source": "/:path+/", "destination": "/", "permanent": true },
     { "source": "/:path+", "destination": "/", "permanent": true }
   ]
 }
